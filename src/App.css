@@ -152,7 +152,7 @@ body {
 }
 
 .btn-secondary {
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(239, 233, 233, 0.1);
   color: #FFFFFF;
   border: none;
   border-radius: 0px;
@@ -223,7 +223,7 @@ body {
 
 .dark-hover:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 32px rgba(0, 255, 209, 0.2);
+  box-shadow: 0 8px 32px rgba(246, 248, 248, 0.2);
 }
 
 .dark-button-animate {

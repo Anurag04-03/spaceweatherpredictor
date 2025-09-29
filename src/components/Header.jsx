@@ -37,9 +37,9 @@ const Header = () => {
             {link.label}
           </Link>
         ))}
-        <button className="btn-primary ml-6">
+        {/* <button className="btn-primary ml-6">
           Get Alerts
-        </button>
+        </button> */}
       </nav>
 
       {/* Mobile Menu Button */}
@@ -66,9 +66,9 @@ const Header = () => {
                 {link.label}
               </Link>
             ))}
-            <button className="btn-primary mt-4 w-full">
+            {/* <button className="btn-primary mt-4 w-full">
               Get Alerts
-            </button>
+            </button> */}
           </nav>
         </div>
       )}

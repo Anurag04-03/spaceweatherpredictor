@@ -79,15 +79,18 @@ const Dashboard = () => {
           </div>
 
           {/* Current Conditions Alert */}
-          <Alert className="mb-8 border-brand-primary bg-bg-secondary">
-            <Activity className="h-4 w-4 text-brand-primary" />
-            <AlertDescription className="text-text-primary">
-              Current space weather conditions: <strong>{currentData.riskLevel}</strong>
-              <span className="text-text-muted ml-2">
-                Last updated: {lastUpdate.toLocaleTimeString()}
-              </span>
-            </AlertDescription>
-          </Alert>
+             <Alert className="mb-8 border-brand-primary bg-bg-secondary">
+               <Activity className="h-4 w-4 text-brand-primary" />
+                     <AlertDescription className="text-text-primary">
+                        <span className="text-white">Current space weather conditions:</span>{" "}
+                         <strong className="text-white">{currentData.riskLevel}</strong>
+                         <span className="text-white ml-2">
+                         Last updated: {lastUpdate.toLocaleTimeString()}
+                </span>
+              </AlertDescription>
+            </Alert>
+
+
 
           <Tabs defaultValue="overview" className="w-full">
             <TabsList className="grid grid-cols-4 w-full mb-8 bg-bg-secondary">
